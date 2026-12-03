@@ -1268,7 +1268,7 @@
          "value":"src\/main.ts"
         }],
  "renderorder":"right-down",
- "tiledversion":"1.12.2",
+ "tiledversion":"1.11.2",
  "tileheight":32,
  "tilesets":[
         {
@@ -1321,8 +1321,17 @@
          "tilewidth":32
         }, 
         {
+         "columns":24,
          "firstgid":3963,
-         "source":"tilesets\/adriaan\/logos tiled.tsx"
+         "image":"tilesets\/adriaan\/logos tiled.png",
+         "imageheight":416,
+         "imagewidth":769,
+         "margin":0,
+         "name":"logos tiled",
+         "spacing":0,
+         "tilecount":312,
+         "tileheight":32,
+         "tilewidth":32
         }],
  "tilewidth":32,
  "type":"map",
